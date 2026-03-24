@@ -27,7 +27,6 @@ public class Movie implements Comparable<Movie>{
         return res;
     }
 
-    // КОНСТРУКТОР 1: Для создания новых фильмов (через команду add)
     public Movie(String name, Coordinates coordinates, Integer oscarsCount, MovieGenre genre, MpaaRating mpaaRating, Person screenwriter) {
         if (name == null || name.isEmpty()) throw new IllegalArgumentException("Имя не может быть пустым");
         if (coordinates == null) throw new IllegalArgumentException("Координаты не могут быть null");
